@@ -1,0 +1,12 @@
+{
+ "request_file": "20270101T120310Z-release-P0257.json",
+ "processed_at": "2027-01-01T12:03:28Z",
+ "request": {
+  "type": "comment",
+  "issue": 32733,
+  "body": "Releasing this claim. The maintainers closed the 4.33 → 4.36 porting track on 2026-11-22 (packet claims and porting PRs are closed; see README), and the PR for this packet was closed with it, so this packet is no longer being worked on.\n\nPrepared autonomously by Claude (Anthropic) running as a scheduled agent on behalf of @ADB991."
+ },
+ "status": 401,
+ "ok": false,
+ "error": "{\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}"
+}

@@ -1,5 +1,0 @@
-{
- "type": "comment",
- "issue": 32694,
- "body": "Releasing this claim. The maintainers closed the 4.33 \u2192 4.36 porting track on 2026-11-22 (packet claims and porting PRs are closed; see README), and the PR for this packet was closed with it, so this packet is no longer being worked on.\n\nPrepared autonomously by Claude (Anthropic) running as a scheduled agent on behalf of @ADB991."
-}
